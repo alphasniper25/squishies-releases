@@ -1,0 +1,15 @@
+{
+  "tag": "squishies-test-experimental",
+  "prerelease": true,
+  "package": "com.kirigitostudios.squishies.playerbeta",
+  "versionCode": 61200,
+  "versionName": "61.2.0",
+  "certificateSha256": "239ac4433ec960d8370bbf4e6d3b5bff1c57eb2b3c4c035fa343a2c0ce507674",
+  "asset": "Squishies-test-experimental-61200.apk",
+  "bytes": 8213255,
+  "sha256": "2155397a5fd9bf9cd40594b5afeafbdbc63b30859d01101f44dfe19dce8383c9",
+  "sourceCommit": "5b56ee2ec8de468fc32fcd8eba5d03563c34446d",
+  "notes": "Squishies 61.2.0 (build 61200): adds the Tank Forge-style in-app updater with signed GitHub release feed, Stable/Experimental channels and verified PackageInstaller installs.",
+  "apkInRepo": false,
+  "feed": "https://github.com/alphasniper25/squishies-releases/releases/tag/squishies-test-experimental"
+}
